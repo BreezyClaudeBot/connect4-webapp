@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect 4 vs Bot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Connect 4 vs Bot</h1>
+    <div class="topbar">
+      <label>Difficulty
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="pro">Pro</option>
+        </select>
+      </label>
+      <button id="restart">New Game</button>
+    </div>
+
+    <div id="status" class="status">Your turn (Red)</div>
+    <div id="board" class="board" aria-label="Connect 4 board"></div>
+
+    <p class="hint">Tap/click a column to drop your piece. First to 4 in a row wins.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
